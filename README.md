@@ -67,3 +67,6 @@ export default tseslint.config([
   },
 ])
 ```
+
+
+<!-- hacked by amiran kingpro -->
